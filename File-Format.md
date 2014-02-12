@@ -1,4 +1,4 @@
-## File Hierarchy
+### File Hierarchy
 
 Points are stored in an octree. All nodes, even intermediate nodes, contain a subset of the whole point cloud.
 
@@ -8,7 +8,7 @@ Points are stored in an octree. All nodes, even intermediate nodes, contain a su
     ./data/rx	The x.th child of the root. x = 0 to 7
     ./data/rxy	The y.th child of the x.th child of the root.
 
-## cloud.js
+### cloud.js
 
 Stores information about the pointcloud in JSON format.
 
