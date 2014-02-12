@@ -13,6 +13,18 @@ Each node may have up to 8 child nodes. The numbers from 0 to 7 inside the node 
 * r0 is the first child of the root node
 * r03 is the fourth child of the first child of the root node
 
+### Octree Hierarchy
+
+Child nodes are arranged like this:
+
+				  3----7
+			     /|   /|
+    y 			2----6 |
+    | -z		| 1--|-5
+    |/			|/   |/
+    O----x		0----4
+
+This means that node 0 is at the origin, node 1 is translated along the -z axis, node 2 is on top of node 0 and so on.
 
 ### cloud.js
 
