@@ -8,6 +8,12 @@ Points are stored in an octree. All nodes, even intermediate nodes, contain a su
     ./data/rx	The x.th child of the root. x = 0 to 7
     ./data/rxy	The y.th child of the x.th child of the root.
 
+Each node may have up to 8 child nodes. The numbers from 0 to 7 inside the node name indicate which child it is. For example:
+* r is the root node
+* r0 is the first child of the root node
+* r03 is the fourth child of the first child of the root node
+
+
 ### cloud.js
 
 Stores information about the pointcloud in JSON format.
