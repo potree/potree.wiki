@@ -1,5 +1,4 @@
-
-## file hierarchy
+## File Hierarchy
 
 Points are stored in an octree. All nodes, even intermediate nodes, contain a subset of the whole point cloud.
 
