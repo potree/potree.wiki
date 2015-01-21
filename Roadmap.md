@@ -1,7 +1,4 @@
 
-
-# Roadmap
-
 Goals / TODOs for future updates.  
 Latest revision: 21.01.2015
 
