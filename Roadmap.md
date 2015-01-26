@@ -21,6 +21,7 @@ to make up for the decreased point size.
 or [Eye-Dome Lighting](http://www.kitware.com/source/home/post/9).
 * Shadow / Line of Sight rendering
 _[ticket](https://github.com/potree/potree/issues/74)_
+* Add map to point cloud projection, like in this demo: http://potree.org/demo/experimental/potree_map_projections/examples/viewer_proj.html
 
 
 **API**
@@ -58,3 +59,5 @@ must be deleted or the browser will run out of memory.
 Can cause the browser to crash on mobile phones.
 _[ticket](https://github.com/potree/potree/issues/76)_
 __(high priority)__
+* Add a flight along path demo similar to the norconsult demo.
+* 
